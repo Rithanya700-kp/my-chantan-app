@@ -31,3 +31,14 @@ Rithanya K P
 
 ## Project Status
 Actively improving.
+
+## 📸 Screenshots
+
+### Home Page
+![Home Page](home.png)
+
+### Chat Interface
+![Chat Interface](chat.png)
+
+### Features
+![Features](features.png)
